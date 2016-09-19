@@ -1,10 +1,11 @@
 # Android Application Development
 
 ## Here are the demo assignments:
-* [Android Demo 01 - Hello Android](https://github.com/hockmaninhenri/android-kurssi/tree/master/HelloAndroid)
+* [Android Demo 01 - Hello Android](https://github.com/hockmaninhenri/android-kurssi/tree/master/HelloAndroid), [Screenshots](https://github.com/hockmaninhenri/android-kurssi/tree/master/HelloAndroid/Screenshots)
 
-  [Demo 01 - Screenshots](https://github.com/hockmaninhenri/android-kurssi/tree/master/HelloAndroid/Screenshots)
-* Android Demo 02 - xxx
+* [Android Demo 02 - Basic UI Controls 1](https://github.com/hockmaninhenri/android-kurssi/tree/master/BasicUIControls), [Screenshots](https://github.com/hockmaninhenri/android-kurssi/tree/master/BasicUIControls/screenshots)
+
+ [Android Demo 02 - Basic UI Controls 2](https://github.com/hockmaninhenri/android-kurssi/tree/master/BasicUIControls2), [Screenshots](https://github.com/hockmaninhenri/android-kurssi/tree/master/BasicUIControls2/screenshots)
 * Android Demo 03 - xxx
 
 
