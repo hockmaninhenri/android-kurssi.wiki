@@ -6,6 +6,11 @@
 * [Android Demo 02 - Basic UI Controls 1](https://github.com/hockmaninhenri/android-kurssi/tree/master/BasicUIControls), [Screenshots](https://github.com/hockmaninhenri/android-kurssi/tree/master/BasicUIControls/screenshots)
 
  [Android Demo 02 - Basic UI Controls 2](https://github.com/hockmaninhenri/android-kurssi/tree/master/BasicUIControls2), [Screenshots](https://github.com/hockmaninhenri/android-kurssi/tree/master/BasicUIControls2/screenshots)
+
+ [Android Demo 02 - Show Location](https://github.com/hockmaninhenri/android-kurssi/tree/master/MapLauncher), [Screenshots](https://github.com/hockmaninhenri/android-kurssi/tree/master/MapLauncher/screenshots)
+
+ [Android Demo 02 - ListView exercise](https://github.com/hockmaninhenri/android-kurssi/tree/master/ListViewExercise), [Screenshots](https://github.com/hockmaninhenri/android-kurssi/tree/master/ListViewExercise/screenshots)
+
 * Android Demo 03 - xxx
 
 
