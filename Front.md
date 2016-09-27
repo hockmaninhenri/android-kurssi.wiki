@@ -11,7 +11,10 @@
 
  [Android Demo 02 - ListView exercise](https://github.com/hockmaninhenri/android-kurssi/tree/master/ListViewExercise), [Screenshots](https://github.com/hockmaninhenri/android-kurssi/tree/master/ListViewExercise/screenshots)
 
-* Android Demo 03 - xxx
+* [Android Demo 03 - Something nice with menus and dialogs](https://github.com/hockmaninhenri/android-kurssi/tree/master/SomethingNiceWithMenusAndDialogs), [Screenshots](https://github.com/hockmaninhenri/android-kurssi/tree/master/SomethingNiceWithMenusAndDialogs/screenshots)
+
+ 
+* Android Demo xx - xxx
 
 
 ![Android Logo](http://www.eopia.biz/images/androidLogoSmall.png)
