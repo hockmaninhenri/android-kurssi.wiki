@@ -13,6 +13,9 @@
 
 * [Android Demo 03 - Something nice with menus and dialogs](https://github.com/hockmaninhenri/android-kurssi/tree/master/SomethingNiceWithMenusAndDialogs), [Screenshots](https://github.com/hockmaninhenri/android-kurssi/tree/master/SomethingNiceWithMenusAndDialogs/screenshots)
 
+* [Android Demo 04 - ImageSwitcher](https://github.com/hockmaninhenri/android-kurssi/tree/master/ImageSwitcher), [Screenshots](https://github.com/hockmaninhenri/android-kurssi/tree/master/ImageSwitcher/screenshots)
+
+ [Android Demo 04 - Musicplayer](https://github.com/hockmaninhenri/android-kurssi/tree/master/MusicPlayer), [Screenshots](https://github.com/hockmaninhenri/android-kurssi/tree/master/MusicPlayer/screenshots)
  
 * Android Demo xx - xxx
 
