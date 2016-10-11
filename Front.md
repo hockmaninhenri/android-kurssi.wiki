@@ -17,6 +17,9 @@
 
  [Android Demo 04 - Musicplayer](https://github.com/hockmaninhenri/android-kurssi/tree/master/MusicPlayer), [Screenshots](https://github.com/hockmaninhenri/android-kurssi/tree/master/MusicPlayer/screenshots)
  
+* [Android Demo 05 - SaveActivityState](https://github.com/hockmaninhenri/android-kurssi/tree/master/SaveActivityState), [Screenshots](https://github.com/hockmaninhenri/android-kurssi/tree/master/SaveActivityState/screenshots)
+
+ 
 * Android Demo xx - xxx
 
 
